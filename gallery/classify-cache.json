@@ -79,14 +79,6 @@
     "trimmed": false,
     "v": 2
   },
-  "17996833578103763": {
-    "classified_at": "2026-11-05T20:07:48+00:00",
-    "gallery_ready": true,
-    "model": "claude-opus-4-8",
-    "painting": true,
-    "trimmed": true,
-    "v": 2
-  },
   "18007744985911785": {
     "classified_at": "2026-07-07T22:03:54+00:00",
     "gallery_ready": true,
@@ -125,14 +117,6 @@
     "model": "claude-opus-4-8",
     "painting": true,
     "trimmed": true,
-    "v": 2
-  },
-  "18085333793660960": {
-    "classified_at": "2026-08-29T21:00:59+00:00",
-    "gallery_ready": false,
-    "model": "claude-opus-4-8",
-    "painting": true,
-    "trimmed": false,
     "v": 2
   },
   "18085414919322213": {
@@ -183,6 +167,14 @@
     "trimmed": false,
     "v": 2
   },
+  "18096106340236645": {
+    "classified_at": "2026-12-25T18:52:25+00:00",
+    "gallery_ready": false,
+    "model": "claude-opus-4-8",
+    "painting": true,
+    "trimmed": false,
+    "v": 2
+  },
   "18099459941085728": {
     "classified_at": "2026-07-07T22:04:01+00:00",
     "gallery_ready": true,
@@ -196,6 +188,14 @@
     "gallery_ready": false,
     "model": "claude-opus-4-8",
     "painting": false,
+    "trimmed": false,
+    "v": 2
+  },
+  "18103963081611785": {
+    "classified_at": "2026-12-25T18:52:27+00:00",
+    "gallery_ready": true,
+    "model": "claude-opus-4-8",
+    "painting": true,
     "trimmed": false,
     "v": 2
   },
