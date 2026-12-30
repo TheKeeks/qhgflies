@@ -103,14 +103,6 @@
     "trimmed": true,
     "v": 2
   },
-  "18069195722523898": {
-    "classified_at": "2026-07-07T22:04:17+00:00",
-    "gallery_ready": false,
-    "model": "claude-opus-4-8",
-    "painting": true,
-    "trimmed": false,
-    "v": 2
-  },
   "18076931954281612": {
     "classified_at": "2026-07-07T22:03:32+00:00",
     "gallery_ready": true,
